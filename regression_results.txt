@@ -1,0 +1,15 @@
+WEEK 03 – REGRESSION RESULTS
+Dataset: self-created synthetic sample | rows=20 | feature=study_hours | target=exam_score
+Split: development=15, held-out test=5; development split into train=10, validation=5
+Validation metrics (same split for all models):
+  Dummy Regressor (mean): MAE=12.860, RMSE=13.886, R2=-0.001
+  Linear Regression: MAE=1.303, RMSE=1.485, R2=0.989
+  Polynomial Regression (degree=2): MAE=0.316, RMSE=0.376, R2=0.999
+Selected by lowest validation RMSE: Polynomial Regression (degree=2)
+Held-out test metrics: MAE=0.550, RMSE=0.675, R2=0.998
+Held-out examples (actual -> predicted):
+  42.0 -> 40.70
+  77.0 -> 76.78
+  53.0 -> 52.42
+  46.0 -> 45.72
+  75.0 -> 75.37
